@@ -1,0 +1,5 @@
+- name: './tools-stub.ts'
+- name: '../lib/index.js'
+  config:
+    mode: enforce
+- name: './demo.ts'
